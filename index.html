@@ -9,17 +9,17 @@
     * { box-sizing: border-box }
     body { margin: 0; background: #faf9f5; color: #202823; font: 17px/1.65 system-ui, sans-serif; }
     main { width: min(100% - 48px, 690px); margin: auto; padding: clamp(48px, 16vh, 180px) 0 56px; }
-    header { display: flex; gap: 30px; align-items: center; border-bottom: 1px solid #ccd4cd; padding-bottom: 34px; margin-bottom: 32px; }
+    header { display: flex; gap: 30px; align-items: center; border-bottom: 1px solid #ccd4cd; padding-bottom: 24px; }
     img { width: 116px; height: 116px; border-radius: 50%; }
     h1 { font: 500 clamp(44px, 7vw, 68px)/1.1 Georgia, serif; letter-spacing: -.045em; margin: 0 0 8px; }
     header p { margin: 0; font-weight: 500; color: #24604e; }
     p { margin: 0 0 22px; }
     .focus { font: 400 clamp(24px, 3vw, 30px)/1.38 Georgia, serif; letter-spacing: -.015em; }
-    nav { display: flex; flex-wrap: wrap; gap: 12px 28px; margin-top: 34px; padding-top: 24px; border-top: 1px solid #ccd4cd; }
+    nav { display: flex; flex-wrap: wrap; gap: 12px 28px; padding: 18px 0; margin-bottom: 32px; border-bottom: 1px solid #ccd4cd; }
     a { color: #185b48; font-size: 16px; font-weight: 600; text-decoration-thickness: 1px; text-underline-offset: 5px; }
     a:hover, a:focus-visible { color: #953f1d; }
     @media (max-width: 560px) {
-      header { flex-direction: column; align-items: start; gap: 18px; padding-bottom: 24px; margin-bottom: 24px; }
+      header { flex-direction: column; align-items: start; gap: 18px; padding-bottom: 20px; }
       img { width: 90px; height: 90px; }
       nav { gap: 14px 20px; }
       body, a { font-size: 16px; }
@@ -35,15 +35,16 @@
         <p>Staff Research Scientist, Google DeepMind</p>
       </div>
     </header>
-    <p class="focus">I work on reinforcement learning for Gemini coding agents.</p>
-    <p>Previously, I worked on long-context pretraining for Gemini Omni.</p>
-    <p>Before joining Google DeepMind, I worked on foundation models for video, image, and 3D generation at Adobe Research.</p>
-    <p>I received my PhD from Cornell University, where I was advised by Noah Snavely, and my bachelor’s degree from Tsinghua University.</p>
     <nav aria-label="Publications and profiles">
       <a href="https://scholar.google.com/citations?user=eVv0MrsAAAAJ&amp;hl=en">Google Scholar</a>
       <a href="https://www.linkedin.com/in/kai-zhang-53910214a/">LinkedIn</a>
       <a href="https://github.com/Kai-46/">GitHub</a>
+      <a href="https://x.com/KaiZhangML">X · @KaiZhangML</a>
     </nav>
+    <p class="focus">I work on reinforcement learning for Gemini coding agents.</p>
+    <p>Previously, I worked on long-context pretraining for Gemini Omni.</p>
+    <p>Before joining Google DeepMind, I worked on foundation models for video, image, and 3D generation at Adobe Research.</p>
+    <p>I received my PhD from Cornell University, where I was advised by Noah Snavely, and my bachelor’s degree from Tsinghua University.</p>
   </main>
 </body>
 </html>
